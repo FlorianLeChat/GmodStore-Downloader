@@ -70,18 +70,9 @@ export default defineConfig(
                     dynamicImports: "never"
                 }
             ],
-            "@stylistic/object-curly-newline": [
-                "error",
-                {
-                    ImportDeclaration: {
-                        minProperties: 0
-                    }
-                }
-            ],
             "@stylistic/comma-style": [ "error", "last" ],
-            "@stylistic/space-in-parens": [ "error", "always" ],
+            "@stylistic/space-in-parens": "off",
             "@stylistic/linebreak-style": [ "error", "unix" ],
-            "@stylistic/array-bracket-spacing": [ "error", "always" ],
             "@stylistic/template-curly-spacing": [ "error", "always" ],
             "@stylistic/member-delimiter-style": [
                 "error",
@@ -96,7 +87,16 @@ export default defineConfig(
                     }
                 }
             ],
-            "@stylistic/computed-property-spacing": [ "error", "always" ]
+            "@stylistic/computed-property-spacing": [ "error", "always" ],
+            "@stylistic/list-style": [
+                "error",
+                {
+                    overrides: {
+                        "()": { singleLine: { spacing: "always" } },
+                        "[]": { singleLine: { spacing: "always" } }
+                    }
+                }
+            ]
         }
     }
 );
