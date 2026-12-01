@@ -16,7 +16,7 @@ default:
 
 lint:eslint:
     stage: lint
-    image: node:22-alpine@sha256:fe4f6d74e20370acb04ad889077d14d0f64a9c8ea6a42bc60cddf1e844699914
+    image: node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
     before_script:
         - npm ci --cache .npm --prefer-offline
     script:
@@ -29,7 +29,7 @@ lint:eslint:
 
 test:vitest:
     stage: test
-    image: node:22-alpine@sha256:fe4f6d74e20370acb04ad889077d14d0f64a9c8ea6a42bc60cddf1e844699914
+    image: node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
     before_script:
         - npm ci --cache .npm --prefer-offline
     script:
@@ -42,7 +42,7 @@ test:vitest:
 
 build:node:
     stage: build
-    image: node:22-alpine@sha256:fe4f6d74e20370acb04ad889077d14d0f64a9c8ea6a42bc60cddf1e844699914
+    image: node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
     before_script:
         - npm ci --cache .npm --prefer-offline
     script:
@@ -100,7 +100,7 @@ analyze:secret-detection:
 
 deploy:pages:
     stage: deploy
-    image: alpine:3@sha256:be2656061b536c1883c4034790e21d0a09c5aaaf51968b89368a3c0371ea2c9a
+    image: alpine:3@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
     rules:
         - if: $CI_COMMIT_TAG
           when: on_success
