@@ -71,7 +71,7 @@ export default defineConfig(
                 }
             ],
             "@stylistic/comma-style": [ "error", "last" ],
-            "@stylistic/space-in-parens": "off",
+            "@stylistic/space-in-parens": [ "error", "always" ],
             "@stylistic/linebreak-style": [ "error", "unix" ],
             "@stylistic/template-curly-spacing": [ "error", "always" ],
             "@stylistic/member-delimiter-style": [
