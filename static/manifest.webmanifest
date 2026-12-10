@@ -1,7 +1,8 @@
 {
     "name": "GmodStore Downloader",
+    "scope": "./",
     "display": "standalone",
-    "start_url": "/",
+    "start_url": "./",
     "short_name": "GmodStore Downloader",
     "description": "📥 A simple web page to download addons through the GmodStore API.",
     "theme_color": "#f0f0f0",
