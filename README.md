@@ -1,4 +1,4 @@
-# 📥 GmodStore Downloader
+# <sub><picture><source media="(prefers-color-scheme: dark)" srcset=".gitlab/images/logo-dark.svg" /><img src=".gitlab/images/logo-light.svg" alt="Logo" width="28" height="28" /></picture></sub> GmodStore Downloader
 
 ![HTML](.gitlab/badges/html.svg)
 ![CSS](.gitlab/badges/css.svg)

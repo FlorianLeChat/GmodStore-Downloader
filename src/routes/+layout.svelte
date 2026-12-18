@@ -42,6 +42,7 @@
 </script>
 
 <svelte:head>
+    <link rel="icon" href={asset( "assets/favicons/favicon.svg" )} type="image/svg+xml" sizes="any" />
     <link rel="icon" href={asset( "assets/favicons/16x16.webp" )} type="image/webp" sizes="16x16" />
     <link rel="icon" href={asset( "assets/favicons/32x32.webp" )} type="image/webp" sizes="32x32" />
     <link rel="icon" href={asset( "assets/favicons/48x48.webp" )} type="image/webp" sizes="48x48" />

@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { asset } from "$app/paths";
     import { PUBLIC_VERSION } from "$app/env/public";
     import { onMount } from "svelte";
     import GitHubCorner from "./(components)/GitHubCorner.svelte";
@@ -66,7 +67,10 @@
 <main>
     <GitHubCorner />
 
-    <h1>📥 GmodStore Downloader</h1>
+    <h1>
+        <img src={asset( "assets/favicons/favicon.svg" )} alt="" width="32" height="32" />
+        GmodStore Downloader
+    </h1>
 
     <code>Version { PUBLIC_VERSION }</code>
 
@@ -86,6 +90,12 @@
 </main>
 
 <style>
+    h1 {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
     code {
         display: block;
         margin-bottom: 1rem;
