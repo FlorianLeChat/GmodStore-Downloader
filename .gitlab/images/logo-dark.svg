@@ -1,7 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" preserveAspectRatio="xMidYMin meet" fill="none">
-  <rect width="32" height="32" rx="7" fill="#061a2e"/>
-  <rect x="6" y="17" width="20" height="9" rx="2.5" fill="#1176d1"/>
-  <circle cx="16" cy="17" r="4.2" fill="#061a2e"/>
-  <rect x="13.5" y="5" width="5" height="6.5" rx="1" fill="#5cb8ff"/>
-  <path d="M9.8 10.5 L22.2 10.5 L16 17.8 Z" fill="#5cb8ff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#061a2e"/>
+  <g stroke="#ffffff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <rect x="20" y="54" width="72" height="54" rx="6"/>
+    <rect x="14" y="44" width="84" height="18" rx="5"/>
+    <rect x="47" y="12" width="20" height="24" rx="4"/>
+    <path d="M34 32 L80 32 L57 56 Z"/>
+    <rect x="96" y="80" width="8" height="30" rx="3"/>
+    <rect x="102" y="96" width="8" height="5" rx="1.5"/>
+    <rect x="102" y="104" width="6" height="5" rx="1.5"/>
+    <circle cx="100" cy="72" r="12"/>
+  </g>
+  <g stroke="#061a2e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <rect x="20" y="54" width="72" height="54" rx="6" fill="#d9904a"/>
+    <rect x="14" y="44" width="84" height="18" rx="5" fill="#f0ad62"/>
+    <rect x="47" y="12" width="20" height="24" rx="4" fill="#4dabf7"/>
+    <path d="M34 32 L80 32 L57 56 Z" fill="#4dabf7"/>
+    <rect x="96" y="80" width="8" height="30" rx="3" fill="#ffd43b"/>
+    <rect x="102" y="96" width="8" height="5" rx="1.5" fill="#ffd43b"/>
+    <rect x="102" y="104" width="6" height="5" rx="1.5" fill="#ffd43b"/>
+    <circle cx="100" cy="72" r="12" fill="#ffd43b"/>
+  </g>
+  <g>
+    <path d="M20 96 L92 96 L92 102 Q92 108 86 108 L26 108 Q20 108 20 102 Z" fill="#b8733a"/>
+    <rect x="48" y="62" width="16" height="46" fill="#e8a868"/>
+    <rect x="51" y="16" width="4" height="18" rx="2" fill="#a5d8ff"/>
+    <circle cx="100" cy="72" r="4.5" fill="#061a2e"/>
+    <path d="M93 64 Q100 60 106 64" stroke="#fff3bf" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>
